@@ -81,9 +81,9 @@ func validateRenderedHostname(h string) error {
 }
 
 type IngressHostname struct {
-	Hostname    string
-	ServiceName string
-	ServicePort int
+	Hostname    string `json:"hostname"`
+	ServiceName string `json:"serviceName"`
+	ServicePort int    `json:"servicePort"`
 }
 
 // RenderPreviewIngress expands cfg.Preview.Ingress[] into one
