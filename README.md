@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** Source now lives at [`bitcomplete/kploy/kployconfig`](https://github.com/bitcomplete/kploy/tree/main/kployconfig). This repo is archived for history.
+
 # kployconfig
 
 Schema, validation, and rendering for `kploy.yaml` — the per-project config file at a project repo's root that opts the project into kploy preview environments.
